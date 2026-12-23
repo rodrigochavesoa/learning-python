@@ -15,6 +15,30 @@ A função `fatores_primos(numero)` recebe um inteiro maior ou igual a 1, exclui
 - Tipos inadequados lançam `TypeError`.
 - Erros de sintaxe, nomes indefinidos e quantidade incorreta de argumentos não fazem parte da validação interna.
 
+### Como utilizar
+
+Com o repositório clonado, abra o terminal na pasta deste desafio e inicie o console interativo do Python:
+
+```bash
+python
+```
+
+Importe a função e experimente diferentes valores:
+
+```pycon
+>>> from fatores import fatores_primos
+>>> fatores_primos(630)
+[2, 3, 3, 5, 7]
+>>> fatores_primos(25)
+[5, 5]
+>>> fatores_primos(13)
+[13]
+>>> fatores_primos(1)
+[]
+```
+
+A função retorna os fatores sem imprimir mensagens. O console interativo exibe automaticamente o resultado. Para sair, digite `exit()`.
+
 ## 2. Testes automatizados
 
 | Entrada | Resultado esperado |
