@@ -14,6 +14,14 @@ def test_numero_um():
     resultado = fatores_primos(1)
     assert resultado == []
 
+def test_menor_numero_primo():
+    resultado = fatores_primos(2)
+    assert resultado == [2]
+
+def test_quadrado_perfeito():
+    resultado = fatores_primos(49)
+    assert resultado == [7, 7]
+
 def test_numero_zero():
     with pytest.raises(ValueError):
         fatores_primos(0)
